@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>balloon risk game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>balloon risk game</h1>
+            <p>pump to earn more points, but don't let it pop</p>
+        </div>
+        
+        <div class="score-panel">
+            <div class="score-item">
+                <span class="label">total score</span>
+                <span class="value">$<span id="totalScore">0</span></span>
+            </div>
+            <div class="score-item">
+                <span class="label">this balloon</span>
+                <span class="value">$<span id="balloonValue">0</span></span>
+            </div>
+            <div class="score-item">
+                <span class="label">balloon</span>
+                <span class="value"><span id="balloonNumber">1</span> of <span id="totalBalloons">15</span></span>
+            </div>
+        </div>
+        
+        <div class="balloon-area">
+            <div id="explosionEffect" class="explosion-effect"></div>
+            <img id="balloon" src="balloonimg.png" alt="balloon" class="balloon">
+        </div>
+        
+        <div class="controls">
+            <button id="pumpBtn" class="pump-btn">pump (+$10)</button>
+            <button id="collectBtn" class="collect-btn">collect points</button>
+        </div>
+        
+        <div class="instructions">
+            <p>spacebar: pump | enter: collect</p>
+        </div>
+        
+        <div id="gameOver" class="game-over hidden">
+            <h2>game complete!</h2>
+            <p>final score: $<span id="finalScore">0</span></p>
+            <button id="restartBtn" class="restart-btn">play again</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html> 
